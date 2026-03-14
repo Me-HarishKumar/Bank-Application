@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Production/Build files
+dist/
+build/
+bin/
+out/
+
+# Environment secrets (Important!)
+.env
+
+# System files
+.DS_Store
+Thumbs.db
